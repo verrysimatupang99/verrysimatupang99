@@ -1,30 +1,10 @@
-<div align="center">
-  <!-- Typing Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vcenter=true&width=750&lines=Hi+%F0%9F%90%8B%2C+I'm+Verry+Bohal+Immanuel+Simatupang;Graphic+Designer+%26+Developer+%7C+Engineered+for+Infinity;Creator+of+codex-dev-mcp-suite+%F0%9F%9A%80;Welcome+to+my+Portfolio+Hub" alt="Typing SVG" />
-  
-  <p align="center">
-    🌌 <b>Graphic Designer & Systems Developer</b> • ⚡ <b>Engineered for Infinity</b> • 🌐 <a href="https://verrysimatupang.dev"><b>verrysimatupang.dev</b></a>
-  </p>
+# Verry Bohal Immanuel Simatupang
 
-  <p align="center">
-    <a href="https://verrysimatupang.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-verrysimatupang.dev-00f0ff?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=black" alt="Portfolio Site"></a>
-    <a href="https://saweria.co/sijuling"><img src="https://img.shields.io/badge/☕_Support_me-Saweria-orange?style=for-the-badge&amp;logo=coffee" alt="Saweria"></a>
-    <a href="https://www.npmjs.com/package/codex-dev-mcp-suite"><img src="https://img.shields.io/npm/v/codex-dev-mcp-suite?style=for-the-badge&amp;color=58a6ff&amp;logo=npm" alt="NPM Version"></a>
-    <a href="https://github.com/verrysimatupang99"><img src="https://img.shields.io/github/followers/verrysimatupang99?style=for-the-badge&amp;color=238636&amp;logo=github" alt="GitHub Followers"></a>
-  </p>
-</div>
+**Graphic Designer & Systems Developer**
 
 ---
 
-### 🏆 GitHub Achievements & Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=verrysimatupang99&theme=radical&no-frame=true&column=6" alt="Trophies" />
-</div>
-
----
-
-### 🚀 Showcase Projects (Featured on [verrysimatupang.dev](https://verrysimatupang.dev))
+### 🚀 Showcase Projects
 
 <table width="100%">
   <tr>
@@ -106,21 +86,6 @@
 
 ---
 
-### 📊 GitHub Activity & Streak
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=verrysimatupang99&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=verrysimatupang99&layout=compact&theme=radical&hide_border=true" alt="Languages" width="49%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=verrysimatupang99&theme=radical&hide_border=true" alt="Streak" width="98%" />
-</div>
-
----
-
 ### 🐍 Contribution Snake Animation
 
 <div align="center">
@@ -146,5 +111,5 @@ Jika karya open-source & desain saya bermanfaat untuk Anda, pertimbangkan donasi
 ---
 
 <div align="center">
-  <sub>🌐 Portfolio: <a href="https://verrysimatupang.dev">verrysimatupang.dev</a> | Built with ❤️ & AI Pair Programming.</sub>
+  <sub>Built with ❤️ & AI Pair Programming.</sub>
 </div>
