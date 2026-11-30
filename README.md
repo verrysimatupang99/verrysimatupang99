@@ -1,6 +1,8 @@
 # Verry Bohal Immanuel Simatupang
 
-**Graphic Designer & Systems Developer**
+**Software engineer with a design background.** I build agent infrastructure, MCP tooling, trading research platforms, and cloud operations systems.
+
+I care about systems that are small enough to understand, local-first where possible, observable in production, and explicit about failure modes.
 
 ---
 
@@ -26,67 +28,47 @@ Local-first Model Context Protocol tooling for coding agents.
 
 ---
 
-### 🛠️ Skillset & Design-Engineering Arsenal
+## Focus areas
 
-<p align="center">
-  <!-- Languages & Engineering -->
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&amp;logo=svelte&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" />
-  <br />
-  <!-- UI/UX & Design -->
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&amp;logo=adobephotoshop&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&amp;logo=canva&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&amp;logo=webgl&amp;logoColor=white" />
-  <br />
-  <!-- Infra & Cloud -->
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazon-aws&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" />
-</p>
+| Area | What I build |
+| --- | --- |
+| Agent infrastructure | Coordination primitives, memory/handoff systems, controlled execution, and audit trails for coding and operations agents. |
+| MCP tooling | Local-first servers that make agent context durable, inspectable, and portable across MCP clients. |
+| Trading research | Research pipelines, telemetry, journals, and execution-quality measurement for multi-market trading experiments. |
+| Cloud operations | Kubernetes and cloud guardrails, cost and credential scanning, incident workflows, deployment automation, and operational runbooks. |
+| Design | Brand systems, UI direction, and visual communication for technical products. |
 
 ---
 
-### 🎮 Vibe Coding & Engineering Philosophy
+## Operating principles
 
-```
-1. ⚡ If code breaks during AI refactoring  --> run checkpoint_restore
-2. 🧠 Token cost expensive?                --> call journal_compress
-3. 🐝 Multiple AI agents in 1 repo?        --> broadcast to memory_swarm_timeline
-4. ☕ Low energy at 2:00 AM?                --> belikan Kopi Hitam di Saweria
-```
+1. Local-first where feasible; zero telemetry by default.
+2. Small components that can be read, tested, and rolled back.
+3. Automation must be policy-gated, auditable, and least-privilege.
+4. Evidence over claims: tests, logs, diffs, and reproducible commands.
 
 ---
 
-### 🐍 Contribution Snake Animation
+## Toolbox
+
+**Languages:** Python, TypeScript/JavaScript, Go, SQL  
+**Infrastructure:** Linux, Docker, Kubernetes, PostgreSQL, AWS, GCP, Alibaba Cloud  
+**Product/design:** Node.js, React/Next.js, Svelte, Figma, brand systems
+
+---
+
+## Contribution activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/verrysimatupang99/verrysimatupang99/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/verrysimatupang99/verrysimatupang99/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/verrysimatupang99/verrysimatupang99/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/verrysimatupang99/verrysimatupang99/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
 
 ---
 
-### ☕ Support My Work / Traktir Kopi
+## Support
 
-Jika karya open-source & desain saya bermanfaat untuk Anda, pertimbangkan donasi secangkir kopi!
-
-<p align="center">
-  <a href="https://saweria.co/sijuling">
-    <img src="https://img.shields.io/badge/Saweria-sijuling-FF813F?style=for-the-badge&amp;logo=saweria&amp;logoColor=white" alt="Saweria Donasi">
-  </a>
-</p>
-
----
-
-<div align="center">
-  <sub>Built with ❤️ & AI Pair Programming.</sub>
-</div>
+If the open-source work is useful, you can support it through [Saweria](https://saweria.co/sijuling).
