@@ -4,48 +4,25 @@
 
 ---
 
-### 🚀 Showcase Projects
+## Selected public work
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧠 codex-dev-mcp-suite</h3>
-      <p align="center">
-        <a href="https://github.com/verrysimatupang99/codex-dev-mcp-suite">
-          <img src="https://img.shields.io/badge/v3.1.1-Autonomous_Agent_OS-blue?style=flat-square&amp;logo=node.js" alt="v3.1.1">
-        </a>
-      </p>
-      <p>Local-first Model Context Protocol (MCP) suite for AI agents (Antigravity, Hermes, Claude Code, Cursor, Codex). Equips agents with persistent memory, anti-compaction handoffs, git-safe checkpoints, and 3D Knowledge Graph dashboard.</p>
-      <p><b>Quickstart:</b> <code>npx codex-dev-mcp-suite init</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📱 SELAMAT & CampIn Apps</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/UI%2FUX-Figma_Design-FF7262?style=flat-square&amp;logo=figma" alt="UI/UX Figma">
-      </p>
-      <p>Modern mobile application UI/UX designs focused on user engagement, outdoor activity tracking, and sleek interface aesthetics.</p>
-      <p><b>Tech:</b> Figma, System Design, Mobile UI/UX</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">⚡ RouterOpti Application</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/System-Optimization-00F0FF?style=flat-square&amp;logo=figma" alt="RouterOpti">
-      </p>
-      <p>Router optimization application featuring an intuitive interface and high-performance system design architecture.</p>
-      <p><b>Tech:</b> System Design, Performance UI/UX</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎨 Brand & Graphic Design</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Winner-2024_Jacket_Design-gold?style=flat-square&amp;logo=adobephotoshop" alt="Winner 2024">
-      </p>
-      <p>Winner of the 2024 Informatics Department Jacket Design Competition. Created 50+ visual branding assets and managed high-impact social media campaigns (62K+ reach).</p>
-      <p><b>Tech:</b> Photoshop, Canva Pro, Brand Identity</p>
-    </td>
-  </tr>
-</table>
+Most of my current public engineering work lives under [MaximaLabs](https://github.com/MaximaLabs).
+
+### [Armada](https://github.com/MaximaLabs/armada)
+
+Control plane for fleets of AI agents and servers.
+
+- Append-only bus plus outbound-only node daemon; hosts poll outward, so there is no SSH fan-in and no inbound listener on managed hosts.
+- Capability ladder (`allow`, `user`, `root`, `sandbox`) with host-side veto and deny-first policy enforcement.
+- Zero runtime dependencies beyond the Python standard library; small single-file components designed to be read, audited, and operated.
+
+### [Dev MCP Suite](https://github.com/MaximaLabs/dev-mcp-suite)
+
+Local-first Model Context Protocol tooling for coding agents.
+
+- Four core MCP servers cover persistent project memory, session handoff/resume, file checkpoints, and token-efficient context briefings.
+- An optional Armada fleet-ops server exposes controlled host health and job workflows to MCP clients.
+- Quickstart: `npx -y @maximalabs/dev-mcp-suite init`
 
 ---
 
