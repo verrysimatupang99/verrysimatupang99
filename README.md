@@ -2,6 +2,13 @@
 
 **Software engineer with a design background.** I build agent infrastructure, MCP tooling, trading research platforms, and cloud operations systems.
 
+![Location](https://img.shields.io/badge/location-Indonesia-0f172a?style=flat-square)
+![Website](https://img.shields.io/badge/portfolio-verrysimatupang.dev-2563eb?style=flat-square)
+![Org](https://img.shields.io/badge/lab-maximalabs.tech-16a34a?style=flat-square)
+![Status](https://img.shields.io/badge/open_to-collaboration-f59e0b?style=flat-square)
+
+🌐 [verrysimatupang.dev](https://verrysimatupang.dev) · [maximalabs.tech](https://maximalabs.tech) · [hello@maximalabs.tech](mailto:hello@maximalabs.tech)
+
 I care about systems that are small enough to understand, local-first where possible, observable in production, and explicit about failure modes.
 
 ---
