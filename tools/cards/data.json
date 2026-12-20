@@ -8,8 +8,7 @@
     "api.github.com users/verrysimatupang99",
     "api.github.com search/issues is:pr+author:verrysimatupang99+is:merged+is:public",
     "api.github.com repos/verrysimatupang99/dev-mcp-suite",
-    "registry.npmjs.org/@maximalabs/dev-mcp-suite",
-    "maximalabs.tech/research"
+    "registry.npmjs.org/@maximalabs/dev-mcp-suite"
   ],
   "snap_label": "snapshot 20 Dec 2026 · source: api.github.com",
   "stats": [
@@ -188,29 +187,7 @@
       "alt": "dev-mcp-suite pull request 17: context-pack incremental index and graph-first brief, merged 18 December 2026"
     }
   ],
-  "posts": [
-    {
-      "tag": "LAB NOTE · RISET",
-      "title": "Solo ERP, six months of iteration — custom only where the flow is specific",
-      "date": "14 Dec 2026",
-      "source": "maximalabs.tech",
-      "alt": "Research note: Solo ERP, six months of iteration, 14 December 2026"
-    },
-    {
-      "tag": "LAB NOTE · RISET",
-      "title": "A SaaS tree against the charter — branches parked on purpose",
-      "date": "14 Dec 2026",
-      "source": "maximalabs.tech",
-      "alt": "Research note: A SaaS tree against the charter, 14 December 2026"
-    },
-    {
-      "tag": "LAB NOTE · RISET",
-      "title": "WEF Future of Jobs 2027 — read the caveat before the headline",
-      "date": "13 Dec 2026",
-      "source": "maximalabs.tech",
-      "alt": "Research note: WEF Future of Jobs 2027, 13 December 2026"
-    }
-  ],
+  "posts": [],
   "stack": [
     [
       "Rust",
@@ -271,9 +248,9 @@
       "alt": "LinkedIn verrysimatupang"
     },
     {
-      "name": "MAXIMALABS",
-      "sub": "the lab — maximalabs.tech",
-      "alt": "MaximaLabs at maximalabs.tech"
+      "name": "GITHUB",
+      "sub": "verrysimatupang99",
+      "alt": "GitHub — verrysimatupang99"
     }
   ],
   "cta": {

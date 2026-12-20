@@ -344,9 +344,10 @@ def build(data_path):
         cards['h-shipped'] = header_card(th, d['titles']['shipped'], d['micro']['shipped'], 'Shipped')
         for i, s in enumerate(d['shipped']):
             cards[f'ship-{i+1}'] = ship_card(th, s['repo'], s['num'], s['title'], s['date'], s['alt'])
-        cards['h-research'] = header_card(th, d['titles']['research'], d['micro']['research'], 'Research')
-        for i, p in enumerate(d['posts']):
-            cards[f'post-{i+1}'] = post_card(th, p['tag'], p['title'], p['date'], p['source'], p['alt'])
+        if d.get('posts'):
+            cards['h-research'] = header_card(th, d['titles']['research'], d['micro']['research'], 'Research')
+            for i, p in enumerate(d['posts']):
+                cards[f'post-{i+1}'] = post_card(th, p['tag'], p['title'], p['date'], p['source'], p['alt'])
         cards['stack'] = stack_card(th, [(x[0], x[1]) for x in d['stack']], d['stack_cols'], d['labels']['stack'])
         cards['h-connect'] = header_card(th, d['titles']['connect'], d['micro']['connect'], 'Connect')
         for i, s in enumerate(d['socials']):
