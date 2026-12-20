@@ -13,6 +13,17 @@ I care about systems that are small enough to understand, local-first where poss
 
 ---
 
+---
+
+## Doing now
+
+| Focus | Status |
+| --- | --- |
+| Wiring Centurion into agent tooling — the centurion-cli MCP wrapper and a workspace-inventory tool in Dev MCP Suite | Shipped 18–20 Dec 2026 |
+| Maintaining Dev MCP Suite — security hardening across checkpoint, init, UI, and update-check; twelve releases on npm | Actively maintained |
+| Pythia evidence gates — execution stays paper-first; promotion to live orders is gated on forward evidence | Paper-first · gated |
+| Olympus in lockdown — the production shift-desk workspace keeps public details teaser-only | Lockdown · teaser-only |
+
 ## Selected public work
 
 Most of my current public engineering work lives under [MaximaLabs](https://github.com/MaximaLabs).
@@ -34,6 +45,21 @@ Local-first Model Context Protocol tooling for coding agents.
 - Quickstart: `npx -y @maximalabs/dev-mcp-suite init`
 
 ---
+
+---
+
+## Recently shipped
+
+Merged pull requests across the public repos, newest first — each row links to its PR.
+
+| Date | Repo | Change |
+| --- | --- | --- |
+| 2026-12-20 | dev-mcp-suite | [centurion_workspaces MCP tool](https://github.com/MaximaLabs/dev-mcp-suite/pull/24) |
+| 2026-12-20 | maximalabs-web | [sitemap.xml for canonical public routes](https://github.com/MaximaLabs/maximalabs-web/pull/25) |
+| 2026-12-19 | dev-mcp-suite | [centurion-cli MCP wrapper scaffold](https://github.com/MaximaLabs/dev-mcp-suite/pull/23) |
+| 2026-12-19 | armada | [hygiene workflow for the fleet bus CI](https://github.com/MaximaLabs/armada/pull/17) |
+| 2026-12-19 | verry-portfolio | [Centurion card added to selected work](https://github.com/verrysimatupang99/verry-portfolio/pull/3) |
+| 2026-12-18 | dev-mcp-suite | [missing v3.5 tool contract implemented](https://github.com/MaximaLabs/dev-mcp-suite/pull/22) |
 
 ## Focus areas
 
