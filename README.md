@@ -16,44 +16,43 @@
 
 **Software engineer with a design background.** I build agent infrastructure, MCP tooling, trading research platforms, and cloud operations systems — small enough to understand, local-first where possible, observable in production, and explicit about failure modes.
 
----
+<div align="center">
+  <a href="https://github.com/verrysimatupang99?tab=repositories"><img src="assets/cards/stats.svg" alt="GitHub statistics verified 20 December 2026: 174 contributions in the last 12 months, 47 merged pull requests in public repositories, 20 public repos, 96 stars on dev-mcp-suite, GitHub member since 2017. Source: api.github.com." width="100%"></a>
+</div>
 
-## Doing now
+<div align="center">
+  <a href="https://verrysimatupang.dev"><img src="assets/cards/now.svg" alt="What I'm doing now: Centurion agent tooling shipped 18–20 December, Dev MCP Suite actively maintained, Pythia evidence gates paper-first, Olympus in lockdown teaser-only." width="100%"></a>
+</div>
 
-| Focus | Status |
-| --- | --- |
-| Wiring Centurion into agent tooling — the centurion-cli MCP wrapper and a workspace-inventory tool in Dev MCP Suite | Shipped 18–20 Dec 2026 |
-| Maintaining Dev MCP Suite — security hardening across checkpoint, init, UI, and update-check | Actively maintained |
-| Pythia evidence gates — execution stays paper-first; promotion to live orders is gated on forward evidence | Paper-first · gated |
-| Olympus in lockdown — the production shift-desk workspace keeps public details teaser-only | Lockdown · teaser-only |
+<div align="center">
+  <img src="assets/cards/h-featured.svg" alt="Featured projects" width="100%">
+</div>
 
----
+<div align="center">
+  <a href="https://github.com/MaximaLabs/dev-mcp-suite"><img src="assets/cards/proj-dev-mcp-suite.svg" alt="Dev MCP Suite — open source, 96 stars, v3.6.2 on npm: local-first MCP servers for coding agents" width="33.33%"></a><a href="https://github.com/MaximaLabs/armada"><img src="assets/cards/proj-armada.svg" alt="Armada — open-source zero-dependency agent fabric across servers" width="33.33%"></a><a href="https://maximalabs.tech/projects/"><img src="assets/cards/proj-centurion.svg" alt="Centurion — private Rust fleet control plane, runs the lab fleet" width="33.33%"></a><a href="https://maximalabs.tech/projects/"><img src="assets/cards/proj-pythia.svg" alt="Pythia — private trading research, profit not claimed, paper-first evidence gates" width="33.33%"></a><a href="https://maximalabs.tech/projects/"><img src="assets/cards/proj-olympus.svg" alt="Olympus — private shift desk in lockdown, teaser-only" width="33.33%"></a><a href="https://verrysimatupang.dev"><img src="assets/cards/proj-portfolio.svg" alt="verrysimatupang.dev — live portfolio deployed on own VPS" width="33.33%"></a>
+</div>
 
-## Featured projects
+<sub>Public work links to its repository; private systems link only to their public teaser — their repos return 404 outside the lab.</sub>
 
-| Project | What it is | Proof |
-| --- | --- | --- |
-| [**Dev MCP Suite**](https://github.com/MaximaLabs/dev-mcp-suite) | Local-first MCP servers for coding agents: persistent project memory, session handoff/resume, file checkpoints, token-efficient briefings, optional fleet operations. `npx -y @maximalabs/dev-mcp-suite init` | Open source · 96★ · v3.6.2 on npm |
-| [**Armada**](https://github.com/MaximaLabs/armada) | Agent fabric across servers: append-only bus plus outbound-only node daemon — no SSH fan-in, no inbound listener on managed hosts. Capability ladder with host-side veto. Zero runtime dependencies beyond the Python standard library. | Open source · zero-dependency core |
-| **Olympus** | Shift desk for cloud operations — prioritised cases, PIC and next action, handover synthesis, incident workflows. Private system. | Private repo · lockdown, teaser-only |
-| **Pythia** | Autonomous execution research with evidence gates before promotion. Multi-market signals, paper execution, costs, promotion decisions. | Private repo · profit not claimed |
-| **Centurion** | Cert-pinned Rust fleet control plane: hub, node daemon, CLI coordinating remote commands and agent sessions over HTTPS :443 without inbound SSH. | Private repo · runs the lab fleet |
-| [**verrysimatupang.dev**](https://verrysimatupang.dev) | This engineer's portfolio — audit-ordered project ledger, honest statuses, no invented metrics. | Live site · deployed on own VPS |
+<div align="center">
+  <img src="assets/cards/h-shipped.svg" alt="Recently shipped" width="100%">
+</div>
 
-Private systems are labelled private; public work links to its repository. Bounty work is labelled as such on the portfolio.
+<div align="center">
+  <a href="https://github.com/MaximaLabs/dev-mcp-suite/pull/24"><img src="assets/cards/ship-1.svg" alt="dev-mcp-suite PR 24: centurion_workspaces MCP tool, merged 20 December 2026" width="33.33%"></a><a href="https://github.com/MaximaLabs/dev-mcp-suite/pull/23"><img src="assets/cards/ship-2.svg" alt="dev-mcp-suite PR 23: centurion-cli MCP wrapper scaffold, merged 19 December 2026" width="33.33%"></a><a href="https://github.com/MaximaLabs/armada/pull/17"><img src="assets/cards/ship-3.svg" alt="armada PR 17: hygiene workflow for the fleet bus CI, merged 19 December 2026" width="33.33%"></a><a href="https://github.com/MaximaLabs/dev-mcp-suite/pull/22"><img src="assets/cards/ship-4.svg" alt="dev-mcp-suite PR 22: missing v3.5 tool contract implemented, merged 18 December 2026" width="33.33%"></a><a href="https://github.com/MaximaLabs/armada/pull/16"><img src="assets/cards/ship-5.svg" alt="armada PR 16: dynamic-field escaping on the status UI, merged 18 December 2026" width="33.33%"></a><a href="https://github.com/MaximaLabs/dev-mcp-suite/pull/17"><img src="assets/cards/ship-6.svg" alt="dev-mcp-suite PR 17: context-pack incremental index and graph-first brief, merged 18 December 2026" width="33.33%"></a>
+</div>
 
----
+<div align="center">
+  <img src="assets/cards/h-research.svg" alt="Latest research notes" width="100%">
+</div>
 
-## Recently shipped
+<div align="center">
+  <a href="https://maximalabs.tech/research/"><img src="assets/cards/post-1.svg" alt="Research note: Solo ERP, six months of iteration — custom only where the flow is specific, 14 December 2026" width="33.33%"></a><a href="https://maximalabs.tech/research/"><img src="assets/cards/post-2.svg" alt="Research note: A SaaS tree against the charter — branches parked on purpose, 14 December 2026" width="33.33%"></a><a href="https://maximalabs.tech/research/"><img src="assets/cards/post-3.svg" alt="Research note: WEF Future of Jobs 2027 — read the caveat before the headline, 13 December 2026" width="33.33%"></a>
+</div>
 
-Merged pull requests in the public repos, newest first — each row links to its PR.
-
-| Date | Repo | Change |
-| --- | --- | --- |
-| 2026-12-20 | dev-mcp-suite | [centurion_workspaces MCP tool](https://github.com/MaximaLabs/dev-mcp-suite/pull/24) |
-| 2026-12-19 | dev-mcp-suite | [centurion-cli MCP wrapper scaffold](https://github.com/MaximaLabs/dev-mcp-suite/pull/23) |
-| 2026-12-19 | armada | [hygiene workflow for the fleet bus CI](https://github.com/MaximaLabs/armada/pull/17) |
-| 2026-12-18 | dev-mcp-suite | [missing v3.5 tool contract implemented](https://github.com/MaximaLabs/dev-mcp-suite/pull/22) |
+<div align="center">
+  <a href="https://github.com/verrysimatupang99?tab=repositories"><img src="assets/cards/stack.svg" alt="Tech stack: Rust, Python, TypeScript, Go, SQL, Docker, Kubernetes, PostgreSQL, MCP, npm" width="100%"></a>
+</div>
 
 ---
 
@@ -69,14 +68,6 @@ Merged pull requests in the public repos, newest first — each row links to its
 
 ---
 
-## Toolbox
-
-**Languages:** Rust, Python, TypeScript/JavaScript, Go, SQL
-**Infrastructure:** Linux, Docker, Kubernetes, nginx, PostgreSQL, AWS, GCP, Alibaba Cloud
-**Product/design:** Node.js, React/Next.js, Svelte, Figma, brand systems
-
----
-
 ## Operating principles
 
 1. Local-first where feasible; zero telemetry by default.
@@ -86,23 +77,25 @@ Merged pull requests in the public repos, newest first — each row links to its
 
 ---
 
-## Connect
+<div align="center">
+  <img src="assets/cards/h-connect.svg" alt="Connect" width="100%">
+</div>
 
-The fastest way to reach me is email — tell me what you are building or what broke.
+<div align="center">
+  <a href="mailto:immanuelsimatupang99@gmail.com"><img src="assets/cards/social-1.svg" alt="Email — fastest reply, tell me what broke" width="25%"></a><a href="https://verrysimatupang.dev"><img src="assets/cards/social-2.svg" alt="Portfolio — verrysimatupang.dev" width="25%"></a><a href="https://www.linkedin.com/in/verrysimatupang"><img src="assets/cards/social-3.svg" alt="LinkedIn — verrysimatupang" width="25%"></a><a href="https://maximalabs.tech"><img src="assets/cards/social-4.svg" alt="MaximaLabs — the lab at maximalabs.tech" width="25%"></a>
+</div>
 
-<p>
-  <a href="mailto:immanuelsimatupang99@gmail.com">immanuelsimatupang99@gmail.com</a> ·
-  <a href="https://verrysimatupang.dev">verrysimatupang.dev</a> ·
-  <a href="https://github.com/MaximaLabs">github.com/MaximaLabs</a> ·
-  <a href="https://www.linkedin.com/in/verrysimatupang">linkedin.com/in/verrysimatupang</a>
-</p>
+<div align="center">
+  <a href="mailto:immanuelsimatupang99@gmail.com"><img src="assets/cards/cta.svg" alt="Build what the evidence can defend — open to collaboration on agent tooling, cloud operations, and research infrastructure" width="100%"></a>
+</div>
 
 Open to collaboration on agent tooling, cloud operations, and research infrastructure — especially the kind where the evidence has to hold up in production.
 
 ---
 
-## Contribution activity
-
+<details>
+<summary><b>Contribution activity — snake animation</b></summary>
+<br>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/verrysimatupang99/verrysimatupang99/output/github-contribution-grid-snake-dark.svg">
@@ -110,6 +103,7 @@ Open to collaboration on agent tooling, cloud operations, and research infrastru
     <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/verrysimatupang99/verrysimatupang99/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
+</details>
 
 ---
 
