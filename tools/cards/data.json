@@ -4,58 +4,280 @@
   "cream": "#f5eee4",
   "amber": "#ffb000",
   "snapshot_date": "2026-12-20",
-  "sources": ["api.github.com users/verrysimatupang99", "api.github.com search/issues is:pr+author:verrysimatupang99+is:merged+is:public", "api.github.com repos/MaximaLabs/dev-mcp-suite", "registry.npmjs.org/@maximalabs/dev-mcp-suite", "maximalabs.tech/research"],
+  "sources": [
+    "api.github.com users/verrysimatupang99",
+    "api.github.com search/issues is:pr+author:verrysimatupang99+is:merged+is:public",
+    "api.github.com repos/verrysimatupang99/dev-mcp-suite",
+    "registry.npmjs.org/@maximalabs/dev-mcp-suite",
+    "maximalabs.tech/research"
+  ],
   "snap_label": "snapshot 20 Dec 2026 · source: api.github.com",
   "stats": [
-    {"big": "174", "l1": "contributions", "l2": "last 12 months"},
-    {"big": "47", "l1": "merged PRs", "l2": "in public repos"},
-    {"big": "20", "l1": "public repos", "l2": "personal account"},
-    {"big": "96", "l1": "stars", "l2": "on dev-mcp-suite", "amber": true},
-    {"big": "2017", "l1": "member since", "l2": "github.com"}
+    {
+      "big": "188",
+      "l1": "contributions",
+      "l2": "last 12 months"
+    },
+    {
+      "big": "53",
+      "l1": "merged PRs",
+      "l2": "in public repos"
+    },
+    {
+      "big": "22",
+      "l1": "public repos",
+      "l2": "personal account"
+    },
+    {
+      "big": "96",
+      "l1": "stars",
+      "l2": "on dev-mcp-suite",
+      "amber": true
+    },
+    {
+      "big": "2017",
+      "l1": "member since",
+      "l2": "github.com"
+    }
   ],
-  "titles": {"now": "WHAT I'M DOING NOW", "featured": "FEATURED PROJECTS", "shipped": "RECENTLY SHIPPED", "research": "LATEST RESEARCH", "connect": "CONNECT"},
-  "micro": {"featured": "public work linked · private systems labelled as such", "shipped": "merged PRs in public repos — each card links its PR", "research": "lab notes — maximalabs.tech/research", "connect": "fastest reply: email"},
+  "titles": {
+    "now": "WHAT I'M DOING NOW",
+    "featured": "FEATURED PROJECTS",
+    "shipped": "RECENTLY SHIPPED",
+    "research": "LATEST RESEARCH",
+    "connect": "CONNECT"
+  },
+  "micro": {
+    "featured": "public work linked · private systems labelled as such",
+    "shipped": "merged PRs in public repos — each card links its PR",
+    "research": "lab notes — maximalabs.tech/research",
+    "connect": "fastest reply: email"
+  },
   "labels": {
-    "stats": "GitHub statistics verified 20 December 2026: 174 contributions in the last 12 months, 47 merged pull requests in public repositories, 20 public repos, 96 stars on dev-mcp-suite, member since 2017. Source: api.github.com.",
+    "stats": "GitHub statistics verified 20 December 2026: 188 contributions in the last 12 months, 53 merged pull requests in public repositories, 22 public repos, 96 stars on dev-mcp-suite, member since 2017. Source: api.github.com.",
     "now": "What I'm doing now: Centurion agent tooling shipped 18-20 December, Dev MCP Suite actively maintained, Pythia evidence gates paper-first, Olympus in lockdown teaser-only.",
     "stack": "Tech stack: Rust, Python, TypeScript, Go, SQL, Docker, Kubernetes, PostgreSQL, MCP, npm",
     "ekosistem": "",
     "cta": "Build what the evidence can defend — open to collaboration on agent tooling, cloud operations, and research infrastructure"
   },
   "now": [
-    {"text": "Wiring Centurion into agent tooling — centurion-cli MCP wrapper and workspace inventory in Dev MCP Suite", "status": "SHIPPED 18–20 DEC", "col": "green"},
-    {"text": "Maintaining Dev MCP Suite — security hardening across checkpoint, init, UI, and update-check", "status": "MAINTAINED", "col": "green"},
-    {"text": "Pythia evidence gates — execution stays paper-first; promotion gated on forward evidence", "status": "PAPER-FIRST", "col": "amber"},
-    {"text": "Olympus in lockdown — the production shift desk keeps public details teaser-only", "status": "LOCKDOWN", "col": "amber"}
+    {
+      "text": "Wiring Centurion into agent tooling — centurion-cli MCP wrapper and workspace inventory in Dev MCP Suite",
+      "status": "SHIPPED 18–20 DEC",
+      "col": "green"
+    },
+    {
+      "text": "Maintaining Dev MCP Suite — security hardening across checkpoint, init, UI, and update-check",
+      "status": "MAINTAINED",
+      "col": "green"
+    },
+    {
+      "text": "Pythia evidence gates — execution stays paper-first; promotion gated on forward evidence",
+      "status": "PAPER-FIRST",
+      "col": "amber"
+    },
+    {
+      "text": "Olympus in lockdown — the production shift desk keeps public details teaser-only",
+      "status": "LOCKDOWN",
+      "col": "amber"
+    }
   ],
   "featured": [
-    {"slug": "dev-mcp-suite", "num": "01", "name": "Dev MCP Suite", "desc": "Local-first MCP servers for coding agents: memory, handoff, checkpoints, briefings.", "tech": "TypeScript · MCP · npm", "status": "96★ OSS", "col": "green", "alt": "Dev MCP Suite: open source, 96 stars, v3.6.2 on npm"},
-    {"slug": "armada", "num": "02", "name": "Armada", "desc": "Agent fabric across servers: append-only bus plus outbound-only node daemon. Zero-dependency core.", "tech": "Python · stdlib-only", "status": "OSS", "col": "green", "alt": "Armada: open-source zero-dependency agent fabric"},
-    {"slug": "centurion", "num": "03", "name": "Centurion", "desc": "Cert-pinned Rust fleet control plane for remote commands and agent sessions over HTTPS — no inbound SSH.", "tech": "Rust · HTTPS :443", "status": "PRIVATE", "col": "amber", "alt": "Centurion: private Rust fleet control plane, runs the lab fleet"},
-    {"slug": "pythia", "num": "04", "name": "Pythia", "desc": "Execution research with evidence gates before promotion. Signals, paper execution, cost accounting.", "tech": "Python · evidence gates", "status": "PRIVATE", "col": "amber", "alt": "Pythia: private trading research, profit not claimed, paper-first"},
-    {"slug": "olympus", "num": "05", "name": "Olympus", "desc": "Shift desk for cloud operations: prioritised cases, PIC and next action, handover synthesis.", "tech": "Rust · shift desk", "status": "LOCKDOWN", "col": "amber", "alt": "Olympus: private shift desk in lockdown, teaser-only"},
-    {"slug": "portfolio", "num": "06", "name": "verrysimatupang.dev", "desc": "This portfolio — audit-ordered project ledger, honest statuses, no invented metrics. Deployed on own VPS.", "tech": "React · Vite · VPS", "status": "LIVE", "col": "green", "alt": "verrysimatupang.dev: live portfolio on own VPS"}
+    {
+      "slug": "dev-mcp-suite",
+      "num": "01",
+      "name": "Dev MCP Suite",
+      "desc": "Local-first MCP servers for coding agents: memory, handoff, checkpoints, briefings.",
+      "tech": "TypeScript · MCP · npm",
+      "status": "96★ OSS",
+      "col": "green",
+      "alt": "Dev MCP Suite: open source, 96 stars, v3.6.2 on npm"
+    },
+    {
+      "slug": "armada",
+      "num": "02",
+      "name": "Armada",
+      "desc": "Agent fabric across servers: append-only bus plus outbound-only node daemon. Zero-dependency core.",
+      "tech": "Python · stdlib-only",
+      "status": "OSS",
+      "col": "green",
+      "alt": "Armada: open-source zero-dependency agent fabric"
+    },
+    {
+      "slug": "centurion",
+      "num": "03",
+      "name": "Centurion",
+      "desc": "Cert-pinned Rust fleet control plane for remote commands and agent sessions over HTTPS — no inbound SSH.",
+      "tech": "Rust · HTTPS :443",
+      "status": "PRIVATE",
+      "col": "amber",
+      "alt": "Centurion: private Rust fleet control plane, runs the lab fleet"
+    },
+    {
+      "slug": "pythia",
+      "num": "04",
+      "name": "Pythia",
+      "desc": "Execution research with evidence gates before promotion. Signals, paper execution, cost accounting.",
+      "tech": "Python · evidence gates",
+      "status": "PRIVATE",
+      "col": "amber",
+      "alt": "Pythia: private trading research, profit not claimed, paper-first"
+    },
+    {
+      "slug": "olympus",
+      "num": "05",
+      "name": "Olympus",
+      "desc": "Shift desk for cloud operations: prioritised cases, PIC and next action, handover synthesis.",
+      "tech": "Rust · shift desk",
+      "status": "LOCKDOWN",
+      "col": "amber",
+      "alt": "Olympus: private shift desk in lockdown, teaser-only"
+    },
+    {
+      "slug": "portfolio",
+      "num": "06",
+      "name": "verrysimatupang.dev",
+      "desc": "This portfolio — audit-ordered project ledger, honest statuses, no invented metrics. Deployed on own VPS.",
+      "tech": "React · Vite · VPS",
+      "status": "LIVE",
+      "col": "green",
+      "alt": "verrysimatupang.dev: live portfolio on own VPS"
+    }
   ],
   "shipped": [
-    {"repo": "dev-mcp-suite", "num": "24", "title": "centurion_workspaces MCP tool — fleet workspace inventory", "date": "20 Dec 2026", "alt": "dev-mcp-suite pull request 24: centurion_workspaces MCP tool, merged 20 December 2026"},
-    {"repo": "dev-mcp-suite", "num": "23", "title": "centurion-cli MCP wrapper scaffold", "date": "19 Dec 2026", "alt": "dev-mcp-suite pull request 23: centurion-cli MCP wrapper scaffold, merged 19 December 2026"},
-    {"repo": "armada", "num": "17", "title": "hygiene workflow for the fleet bus CI", "date": "19 Dec 2026", "alt": "armada pull request 17: hygiene workflow for the fleet bus CI, merged 19 December 2026"},
-    {"repo": "dev-mcp-suite", "num": "22", "title": "missing v3.5 tool contract implemented", "date": "18 Dec 2026", "alt": "dev-mcp-suite pull request 22: missing v3.5 tool contract implemented, merged 18 December 2026"},
-    {"repo": "armada", "num": "16", "title": "dynamic-field escaping on the status UI", "date": "18 Dec 2026", "alt": "armada pull request 16: dynamic-field escaping on the status UI, merged 18 December 2026"},
-    {"repo": "dev-mcp-suite", "num": "17", "title": "context-pack incremental index, graph-first brief", "date": "18 Dec 2026", "alt": "dev-mcp-suite pull request 17: context-pack incremental index and graph-first brief, merged 18 December 2026"}
+    {
+      "repo": "dev-mcp-suite",
+      "num": "24",
+      "title": "centurion_workspaces MCP tool — fleet workspace inventory",
+      "date": "20 Dec 2026",
+      "alt": "dev-mcp-suite pull request 24: centurion_workspaces MCP tool, merged 20 December 2026"
+    },
+    {
+      "repo": "dev-mcp-suite",
+      "num": "23",
+      "title": "centurion-cli MCP wrapper scaffold",
+      "date": "19 Dec 2026",
+      "alt": "dev-mcp-suite pull request 23: centurion-cli MCP wrapper scaffold, merged 19 December 2026"
+    },
+    {
+      "repo": "armada",
+      "num": "17",
+      "title": "hygiene workflow for the fleet bus CI",
+      "date": "19 Dec 2026",
+      "alt": "armada pull request 17: hygiene workflow for the fleet bus CI, merged 19 December 2026"
+    },
+    {
+      "repo": "dev-mcp-suite",
+      "num": "22",
+      "title": "missing v3.5 tool contract implemented",
+      "date": "18 Dec 2026",
+      "alt": "dev-mcp-suite pull request 22: missing v3.5 tool contract implemented, merged 18 December 2026"
+    },
+    {
+      "repo": "armada",
+      "num": "16",
+      "title": "dynamic-field escaping on the status UI",
+      "date": "18 Dec 2026",
+      "alt": "armada pull request 16: dynamic-field escaping on the status UI, merged 18 December 2026"
+    },
+    {
+      "repo": "dev-mcp-suite",
+      "num": "17",
+      "title": "context-pack incremental index, graph-first brief",
+      "date": "18 Dec 2026",
+      "alt": "dev-mcp-suite pull request 17: context-pack incremental index and graph-first brief, merged 18 December 2026"
+    }
   ],
   "posts": [
-    {"tag": "LAB NOTE · RISET", "title": "Solo ERP, six months of iteration — custom only where the flow is specific", "date": "14 Dec 2026", "source": "maximalabs.tech", "alt": "Research note: Solo ERP, six months of iteration, 14 December 2026"},
-    {"tag": "LAB NOTE · RISET", "title": "A SaaS tree against the charter — branches parked on purpose", "date": "14 Dec 2026", "source": "maximalabs.tech", "alt": "Research note: A SaaS tree against the charter, 14 December 2026"},
-    {"tag": "LAB NOTE · RISET", "title": "WEF Future of Jobs 2027 — read the caveat before the headline", "date": "13 Dec 2026", "source": "maximalabs.tech", "alt": "Research note: WEF Future of Jobs 2027, 13 December 2026"}
+    {
+      "tag": "LAB NOTE · RISET",
+      "title": "Solo ERP, six months of iteration — custom only where the flow is specific",
+      "date": "14 Dec 2026",
+      "source": "maximalabs.tech",
+      "alt": "Research note: Solo ERP, six months of iteration, 14 December 2026"
+    },
+    {
+      "tag": "LAB NOTE · RISET",
+      "title": "A SaaS tree against the charter — branches parked on purpose",
+      "date": "14 Dec 2026",
+      "source": "maximalabs.tech",
+      "alt": "Research note: A SaaS tree against the charter, 14 December 2026"
+    },
+    {
+      "tag": "LAB NOTE · RISET",
+      "title": "WEF Future of Jobs 2027 — read the caveat before the headline",
+      "date": "13 Dec 2026",
+      "source": "maximalabs.tech",
+      "alt": "Research note: WEF Future of Jobs 2027, 13 December 2026"
+    }
   ],
-  "stack": [["Rust", "language"], ["Python", "language"], ["TypeScript", "language"], ["Go", "language"], ["SQL", "language"], ["Docker", "runtime"], ["Kubernetes", "orchestration"], ["PostgreSQL", "database"], ["MCP", "protocol"], ["npm", "registry"]],
+  "stack": [
+    [
+      "Rust",
+      "language"
+    ],
+    [
+      "Python",
+      "language"
+    ],
+    [
+      "TypeScript",
+      "language"
+    ],
+    [
+      "Go",
+      "language"
+    ],
+    [
+      "SQL",
+      "language"
+    ],
+    [
+      "Docker",
+      "runtime"
+    ],
+    [
+      "Kubernetes",
+      "orchestration"
+    ],
+    [
+      "PostgreSQL",
+      "database"
+    ],
+    [
+      "MCP",
+      "protocol"
+    ],
+    [
+      "npm",
+      "registry"
+    ]
+  ],
   "stack_cols": 5,
   "socials": [
-    {"name": "EMAIL", "sub": "fastest reply — tell me what broke", "alt": "Email immanuelsimatupang99@gmail.com"},
-    {"name": "PORTFOLIO", "sub": "verrysimatupang.dev", "alt": "Portfolio verrysimatupang.dev"},
-    {"name": "LINKEDIN", "sub": "/in/verrysimatupang", "alt": "LinkedIn verrysimatupang"},
-    {"name": "MAXIMALABS", "sub": "the lab — maximalabs.tech", "alt": "MaximaLabs at maximalabs.tech"}
+    {
+      "name": "EMAIL",
+      "sub": "fastest reply — tell me what broke",
+      "alt": "Email immanuelsimatupang99@gmail.com"
+    },
+    {
+      "name": "PORTFOLIO",
+      "sub": "verrysimatupang.dev",
+      "alt": "Portfolio verrysimatupang.dev"
+    },
+    {
+      "name": "LINKEDIN",
+      "sub": "/in/verrysimatupang",
+      "alt": "LinkedIn verrysimatupang"
+    },
+    {
+      "name": "MAXIMALABS",
+      "sub": "the lab — maximalabs.tech",
+      "alt": "MaximaLabs at maximalabs.tech"
+    }
   ],
-  "cta": {"big": "BUILD WHAT THE EVIDENCE CAN DEFEND", "sub": "open to collaboration on agent tooling, cloud operations, and research infrastructure — immanuelsimatupang99@gmail.com"}
+  "cta": {
+    "big": "BUILD WHAT THE EVIDENCE CAN DEFEND",
+    "sub": "open to collaboration on agent tooling, cloud operations, and research infrastructure — immanuelsimatupang99@gmail.com"
+  }
 }
