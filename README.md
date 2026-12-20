@@ -13,8 +13,6 @@ I care about systems that are small enough to understand, local-first where poss
 
 ---
 
----
-
 ## Doing now
 
 | Focus | Status |
@@ -23,6 +21,8 @@ I care about systems that are small enough to understand, local-first where poss
 | Maintaining Dev MCP Suite — security hardening across checkpoint, init, UI, and update-check; twelve releases on npm | Actively maintained |
 | Pythia evidence gates — execution stays paper-first; promotion to live orders is gated on forward evidence | Paper-first · gated |
 | Olympus in lockdown — the production shift-desk workspace keeps public details teaser-only | Lockdown · teaser-only |
+
+---
 
 ## Selected public work
 
@@ -46,8 +46,6 @@ Local-first Model Context Protocol tooling for coding agents.
 
 ---
 
----
-
 ## Recently shipped
 
 Merged pull requests across the public repos, newest first — each row links to its PR.
@@ -60,6 +58,8 @@ Merged pull requests across the public repos, newest first — each row links to
 | 2026-12-19 | armada | [hygiene workflow for the fleet bus CI](https://github.com/MaximaLabs/armada/pull/17) |
 | 2026-12-19 | verry-portfolio | [Centurion card added to selected work](https://github.com/verrysimatupang99/verry-portfolio/pull/3) |
 | 2026-12-18 | dev-mcp-suite | [missing v3.5 tool contract implemented](https://github.com/MaximaLabs/dev-mcp-suite/pull/22) |
+
+---
 
 ## Focus areas
 
