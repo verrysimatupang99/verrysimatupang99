@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="Verry Simatupang — builder and agent engineer: cloud ops, Rust, AI tooling. Software engineer with a design background; evidence has to survive contact with real work." width="100%">
+  <img src="assets/brand/browser-download-20261220T124838.132666869Z-2-Gemini_Generated_Image_cfb0f8981b652558.jpeg" alt="Verry Simatupang — builder and agent engineer: cloud ops, Rust, AI tooling. Software engineer with a design background; evidence has to survive contact with real work." width="100%">
 </div>
 
 <div align="center">
