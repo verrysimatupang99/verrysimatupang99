@@ -1,37 +1,61 @@
 {
   "brand": "personal",
-  "ink": "#0a0a0b",
-  "cream": "#f5eee4",
-  "amber": "#ffb000",
-  "snapshot_date": "2026-12-20",
+  "snapshot_date": "2026-12-26",
   "sources": [
     "api.github.com users/verrysimatupang99",
     "api.github.com search/issues is:pr+author:verrysimatupang99+is:merged+is:public",
-    "api.github.com repos/verrysimatupang99/dev-mcp-suite",
-    "registry.npmjs.org/@maximalabs/dev-mcp-suite"
+    "api.github.com repos/MaximaLabs/dev-mcp-suite",
+    "registry.npmjs.org/@maximalabs/dev-mcp-suite",
+    "api.npmjs.org downloads @maximalabs/dev-mcp-suite",
+    "github.com/users/verrysimatupang99/contributions"
   ],
-  "snap_label": "snapshot 20 Dec 2026 · source: api.github.com",
+  "snap_label": "snapshot 26 Dec 2026 · source: api.github.com",
+  "kicker": "AI-Driven / Cloud Ops & Agent Engineer",
+  "lede": "Cloud Ops Engineer at Indosat Ooredoo Hutchison. I build AI-Driven tools for cloud operators and the agents they work with.",
+  "labels": {
+    "hero": "Verry Simatupang — AI-Driven / Cloud Ops & Agent Engineer. Cloud Ops Engineer at Indosat Ooredoo Hutchison; builds AI-Driven tools for cloud operators and the agents they work with.",
+    "stats": "GitHub statistics verified 26 December 2026: 191 contributions in the last 12 months, 59 merged pull requests in public repositories, 17 public repos, 97 stars on dev-mcp-suite, member since 2017. Sources: api.github.com and github.com/verrysimatupang99/contributions.",
+    "now": "What I'm doing now: Centurion agent tooling shipped 18 to 20 December, Dev MCP Suite actively maintained at v4.0.1, Pythia evidence gates paper-first, Olympus in lockdown teaser-only.",
+    "featured": "Featured projects from verrysimatupang.dev: public work linked, private systems left unlinked.",
+    "shipped": "Six merged pull requests in public repositories, 17 to 20 December 2026.",
+    "stack": "Tech stack: Rust, Python, TypeScript, Go, SQL, Docker, Kubernetes, PostgreSQL, MCP, npm",
+    "connect": "Fastest reply: email.",
+    "cta": "Build what the evidence can defend — open to collaboration on agent tooling, cloud operations, and research infrastructure."
+  },
+  "titles": {
+    "now": "What I'm doing now",
+    "featured": "Selected work",
+    "shipped": "Recently shipped",
+    "stack": "Toolbox",
+    "connect": "Connect"
+  },
+  "micro": {
+    "now": "status per 26 Dec 2026",
+    "featured": "public work linked · private systems labelled as such",
+    "shipped": "merged PRs in public repos — each card links its PR",
+    "connect": "fastest reply: email"
+  },
   "stats": [
     {
-      "big": "188",
+      "big": "191",
       "l1": "contributions",
       "l2": "last 12 months"
     },
     {
-      "big": "53",
+      "big": "59",
       "l1": "merged PRs",
-      "l2": "in public repos"
+      "l2": "public repos"
     },
     {
-      "big": "22",
+      "big": "17",
       "l1": "public repos",
-      "l2": "personal account"
+      "l2": "personal"
     },
     {
-      "big": "96",
+      "big": "97",
       "l1": "stars",
-      "l2": "on dev-mcp-suite",
-      "amber": true
+      "l2": "dev-mcp-suite",
+      "accent": true
     },
     {
       "big": "2017",
@@ -39,26 +63,6 @@
       "l2": "github.com"
     }
   ],
-  "titles": {
-    "now": "WHAT I'M DOING NOW",
-    "featured": "FEATURED PROJECTS",
-    "shipped": "RECENTLY SHIPPED",
-    "research": "LATEST RESEARCH",
-    "connect": "CONNECT"
-  },
-  "micro": {
-    "featured": "public work linked · private systems labelled as such",
-    "shipped": "merged PRs in public repos — each card links its PR",
-    "research": "lab notes — maximalabs.tech/research",
-    "connect": "fastest reply: email"
-  },
-  "labels": {
-    "stats": "GitHub statistics verified 20 December 2026: 188 contributions in the last 12 months, 53 merged pull requests in public repositories, 22 public repos, 96 stars on dev-mcp-suite, member since 2017. Source: api.github.com.",
-    "now": "What I'm doing now: Centurion agent tooling shipped 18-20 December, Dev MCP Suite actively maintained, Pythia evidence gates paper-first, Olympus in lockdown teaser-only.",
-    "stack": "Tech stack: Rust, Python, TypeScript, Go, SQL, Docker, Kubernetes, PostgreSQL, MCP, npm",
-    "ekosistem": "",
-    "cta": "Build what the evidence can defend — open to collaboration on agent tooling, cloud operations, and research infrastructure"
-  },
   "now": [
     {
       "text": "Wiring Centurion into agent tooling — centurion-cli MCP wrapper and workspace inventory in Dev MCP Suite",
@@ -66,7 +70,7 @@
       "col": "green"
     },
     {
-      "text": "Maintaining Dev MCP Suite — security hardening across checkpoint, init, UI, and update-check",
+      "text": "Maintaining Dev MCP Suite — v4.0.1 fixes install for Hermes without overwriting existing config",
       "status": "MAINTAINED",
       "col": "green"
     },
@@ -83,64 +87,64 @@
   ],
   "featured": [
     {
-      "slug": "dev-mcp-suite",
+      "slug": "olympus",
       "num": "01",
-      "name": "Dev MCP Suite",
-      "desc": "Local-first MCP servers for coding agents: memory, handoff, checkpoints, briefings.",
-      "tech": "TypeScript · MCP · npm",
-      "status": "96★ OSS",
-      "col": "green",
-      "alt": "Dev MCP Suite: open source, 96 stars, v3.6.2 on npm"
+      "name": "Olympus",
+      "desc": "Keep shift handovers in one place.",
+      "tech": "Rust / Cloud Operations / Salesforce Shadow",
+      "status": "PRIVATE REPO · LOCKDOWN",
+      "accent": "#f0b429",
+      "alt": "Olympus — private shift desk in lockdown, teaser-only"
     },
     {
-      "slug": "armada",
+      "slug": "dev-mcp-suite",
       "num": "02",
-      "name": "Armada",
-      "desc": "Agent fabric across servers: append-only bus plus outbound-only node daemon. Zero-dependency core.",
-      "tech": "Python · stdlib-only",
-      "status": "OSS",
-      "col": "green",
-      "alt": "Armada: open-source zero-dependency agent fabric"
-    },
-    {
-      "slug": "centurion",
-      "num": "03",
-      "name": "Centurion",
-      "desc": "Cert-pinned Rust fleet control plane for remote commands and agent sessions over HTTPS — no inbound SSH.",
-      "tech": "Rust · HTTPS :443",
-      "status": "PRIVATE",
-      "col": "amber",
-      "alt": "Centurion: private Rust fleet control plane, runs the lab fleet"
+      "name": "Dev MCP Suite",
+      "desc": "Resume coding with project memory.",
+      "tech": "MCP / Node.js / npm",
+      "status": "OPEN SOURCE · MIT · 97 STARS",
+      "accent": "#ef6c4d",
+      "alt": "Dev MCP Suite — open source, 97 stars, v4.0.1 on npm: local-first MCP servers for coding agents"
     },
     {
       "slug": "pythia",
-      "num": "04",
+      "num": "03",
       "name": "Pythia",
-      "desc": "Execution research with evidence gates before promotion. Signals, paper execution, cost accounting.",
-      "tech": "Python · evidence gates",
-      "status": "PRIVATE",
-      "col": "amber",
-      "alt": "Pythia: private trading research, profit not claimed, paper-first"
+      "desc": "Test returns after trading costs.",
+      "tech": "Rust / Market Data / Evidence Gates",
+      "status": "PRIVATE REPO · RESEARCH",
+      "accent": "#5ec269",
+      "alt": "Pythia — private trading research, profit not claimed, paper-first evidence gates"
     },
     {
-      "slug": "olympus",
+      "slug": "centurion",
+      "num": "04",
+      "name": "Centurion",
+      "desc": "Manage a fleet from one control plane.",
+      "tech": "Rust / Fleet Control / HTTPS :443",
+      "status": "PRIVATE REPO · RUST",
+      "accent": "#4da8da",
+      "alt": "Centurion — private Rust fleet control plane, runs the lab fleet"
+    },
+    {
+      "slug": "idx-oracle",
       "num": "05",
-      "name": "Olympus",
-      "desc": "Shift desk for cloud operations: prioritised cases, PIC and next action, handover synthesis.",
-      "tech": "Rust · shift desk",
-      "status": "LOCKDOWN",
-      "col": "amber",
-      "alt": "Olympus: private shift desk in lockdown, teaser-only"
+      "name": "IDX Oracle",
+      "desc": "Test market forecasts on unseen data.",
+      "tech": "Python / LightGBM / Backtesting",
+      "status": "OPEN SOURCE · MIT",
+      "accent": "#b47ed9",
+      "alt": "IDX Oracle — open-source market forecast evaluation on unseen data"
     },
     {
-      "slug": "portfolio",
+      "slug": "armada",
       "num": "06",
-      "name": "verrysimatupang.dev",
-      "desc": "This portfolio — audit-ordered project ledger, honest statuses, no invented metrics. Deployed on own VPS.",
-      "tech": "React · Vite · VPS",
-      "status": "LIVE",
-      "col": "green",
-      "alt": "verrysimatupang.dev: live portfolio on own VPS"
+      "name": "Armada",
+      "desc": "Self-hosted control plane for fleets of agents and servers: outbound-only node daemon, append-only bus, no inbound ports.",
+      "tech": "Python / stdlib-only",
+      "status": "OPEN SOURCE · MIT",
+      "accent": "#7fb069",
+      "alt": "Armada — open-source zero-dependency agent fabric across servers"
     }
   ],
   "shipped": [
@@ -187,7 +191,6 @@
       "alt": "dev-mcp-suite pull request 17: context-pack incremental index and graph-first brief, merged 18 December 2026"
     }
   ],
-  "posts": [],
   "stack": [
     [
       "Rust",
@@ -234,7 +237,7 @@
   "socials": [
     {
       "name": "EMAIL",
-      "sub": "fastest reply — tell me what broke",
+      "sub": "immanuelsimatupang99@gmail.com",
       "alt": "Email immanuelsimatupang99@gmail.com"
     },
     {
@@ -255,6 +258,7 @@
   ],
   "cta": {
     "big": "BUILD WHAT THE EVIDENCE CAN DEFEND",
-    "sub": "open to collaboration on agent tooling, cloud operations, and research infrastructure — immanuelsimatupang99@gmail.com"
+    "sub": "open to collaboration on agent tooling, cloud operations, and research infrastructure — immanuelsimatupang99@gmail.com",
+    "link": "verrysimatupang.dev"
   }
 }
